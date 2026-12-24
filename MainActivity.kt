@@ -163,7 +163,7 @@ class FxRenderer(private val onSurface: (Surface) -> Unit) : GLSurfaceView.Rende
             glAttachShader(p, s)
         }
         glLinkProgram(p)
-        return 
-        p
+        return p
+        
     }
 }
